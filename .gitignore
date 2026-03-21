@@ -1,0 +1,21 @@
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.log
+*.tmp
+
+# Unreal specific
+*.pdb
+*.obj
+*.exe
+*.dll
+
+# User settings
+*.suo
+*.user
+*.userprefs
